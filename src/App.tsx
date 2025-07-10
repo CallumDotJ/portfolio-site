@@ -9,7 +9,7 @@ export default function App() {
   return (
     <>
       <NavBar />
-      <main className="pt-20 px-4 mt-10 mx-20 md:mx-25 sm:mx-2">
+      <main className="">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
