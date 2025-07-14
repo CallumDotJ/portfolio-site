@@ -51,7 +51,7 @@ export default function Home() {
                   I build custom websites and mobile applications that are fast,
                   responsive, and built to convert.
                 </p>
-                <div className="mt-10 flex flex-col sm:flex-row items-center justify-center sm:justify-start gap-4">
+                <div className="mt-15 flex flex-col items-center justify-evenly sm:flex-row sm:justify-baseline gap-4">
                   <Link to="/contact">
                     <button className="bg-black text-white px-4 py-2 hover:bg-gray-400 w-40 border rounded-2xl">
                       Contact
@@ -74,12 +74,12 @@ export default function Home() {
           </div>
         </section>
         {/* Services Section - now properly pushed below */}
-        <div className="mt-20 md:p-10 text-center ">
+        <div className="mt-10 md:p-10 p-10 text-center ">
           <h1 className="text-3xl font-bold mb-4 ">Services</h1>
           <p className="text-lg text-center font-semibold">
             Here’s what I can help you with...
           </p>
-          <div className="flex justify-evenly space-x-20 pt-2.5 pb-2 ">
+          <div className="flex flex-col justify-center md:flex-row md:justify-evenly space-x-20 pt-2.5 pb-2">
             <ul className="list-disc space-y-1 text-start">
               <li>Custom Website Development</li>
               <li>Custom Application Development</li>
@@ -92,7 +92,7 @@ export default function Home() {
             </ul>
           </div>
           <Link to="/services">
-            <button className="border-0 bg-black text-white p-2 w-40 rounded-2xl text-center">
+            <button className="border-0 bg-black text-white p-2 mt-3 w-40 rounded-2xl text-center hover:bg-gray-400">
               Services
             </button>
           </Link>
@@ -130,6 +130,27 @@ export default function Home() {
                 bullets={currentWhy.bullets}
               />
             ))}
+          </div>
+        </section>
+
+        <section>
+          <div className="flex flex-col sm:flex-row md:pr-70 space-y-3 justify-center items-center mb-10  space-x-5 ">
+            <p className="">
+              Let's have a look at the{" "}
+              <span className="font-bold">package deals</span>...
+            </p>
+            <div className="flex space-x-3 space-y-6 mt-10">
+              <img
+                src="arro.webp"
+                alt="Description"
+                className="w-28 h-28 rounded-full object-cover"
+              />
+              <Link to="/services ">
+                <button className="border-0 bg-black text-white p-2 w-28 h-28 rounded-4xl text-center font-semibold hover:bg-gray-400">
+                  Services
+                </button>
+              </Link>
+            </div>
           </div>
         </section>
       </div>
