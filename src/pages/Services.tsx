@@ -47,12 +47,9 @@ export default function Services() {
   return (
     <>
       {/* Top Margin Div */}
-      <div className="mt-20 mx-5">
-        <div className="flex items-center justify-start ml-20 font-bold ">
-          <h1 className="">My Services</h1>
-        </div>
-        <div className="flex flex-col justify-evenly space-y-10">
-          <div className="flex flex-col sm:flex-row justify-evenly items-center">
+      <div className="py-20 px-5 bg-gradient-to-b from-gray-200 to-gray-500">
+        <div className="flex flex-col justify-center items-center space-y-15">
+          <div className="flex flex-col sm:flex-row justify-evenly items-center space-x-30">
             <PriceBox
               packageItems={websitePackage.packageItems}
               packageName={websitePackage.packageName}
@@ -60,7 +57,7 @@ export default function Services() {
             ></PriceBox>
             <ProjectExample></ProjectExample>
           </div>
-          <div className="flex flex-col sm:flex-row justify-evenly items-center">
+          <div className="flex flex-col sm:flex-row justify-evenly items-center space-x-30">
             <ProjectExample></ProjectExample>
             <PriceBox
               packageItems={proWebPackage.packageItems}
@@ -68,7 +65,7 @@ export default function Services() {
               price={proWebPackage.price}
             ></PriceBox>
           </div>
-          <div className="flex flex-col sm:flex-row justify-evenly items-center">
+          <div className="flex flex-col sm:flex-row justify-evenly items-center space-x-30">
             <PriceBox
               packageItems={appPackage.packageItems}
               packageName={appPackage.packageName}

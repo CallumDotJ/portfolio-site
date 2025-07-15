@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import Card from "../components/Card";
 import HeroSection from "../components/HeroSection";
+import "animate.css";
+import { motion } from "framer-motion";
 
 const whyUs = [
   {
@@ -37,9 +39,9 @@ export default function Home() {
     <>
       <HeroSection></HeroSection>
       {/* Welcome Section */}
-      <div className="px-4">
+      <div className="px-4 bg-gradient-to-b from-gray-200 to-gray-500">
         <section id="welcome">
-          <div className="flex flex-col justify-start w-full px-4 mt-10">
+          <div className="flex flex-col justify-start w-full px-4 pt-10">
             <div className="flex flex-col-reverse md:flex-row items-center justify-center md:p-10 gap-10">
               {/* Text Content */}
               <div className="w-full md:max-w-2xl text-center md:text-left">
@@ -134,23 +136,28 @@ export default function Home() {
         </section>
 
         <section>
-          <div className="flex flex-col sm:flex-row md:pr-70 space-y-3 justify-center items-center mb-10  space-x-5 ">
+          <div className="flex flex-col sm:flex-row md:pr-30 md:space-y-0 space-y-5 justify-center items-center pb-10  space-x-5 ">
             <p className="">
               Let's have a look at the{" "}
               <span className="font-bold">package deals</span>...
             </p>
-            <div className="flex space-x-3 space-y-6 mt-10">
-              <img
-                src="arro.webp"
-                alt="Description"
-                className="w-28 h-28 rounded-full object-cover"
-              />
-              <Link to="/services ">
-                <button className="border-0 bg-black text-white p-2 w-28 h-28 rounded-4xl text-center font-semibold hover:bg-gray-400">
-                  Services
-                </button>
-              </Link>
-            </div>
+
+            <Link to="/services ">
+              <motion.button
+                className="text-white bg-black px-5 py-3 rounded-lg flex items-center gap-2"
+                animate={{
+                  x: [0, -3, 3, -2, 2, 0],
+                }}
+                transition={{
+                  repeat: Infinity,
+                  duration: 1.5,
+                  repeatDelay: 2,
+                }}
+              >
+                Next
+                <span>→</span>
+              </motion.button>
+            </Link>
           </div>
         </section>
       </div>

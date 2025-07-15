@@ -13,7 +13,7 @@ function Card(props: CardProps) {
       viewport={{ once: true, amount: 0.4 }}
       transition={{ duration: 0.6, delay: 0.1 }}
     >
-      <div className="bg-gray-200 rounded-lg shadow-md overflow-hidden text-left max-w-6xl mx-auto">
+      <div className="bg-gray-300 rounded-lg shadow-md overflow-hidden text-left max-w-6xl mx-auto">
         <div className="flex flex-col md:flex-row items-center md:items-start">
           {/* Text Section */}
           <div className="p-6 flex-1">

@@ -2,7 +2,7 @@ import { Link } from "react-scroll";
 
 const HeroSection = () => {
   return (
-    <div className="relative bg-gradient-to-r from-purple-600 to-blue-600 h-screen text-white overflow-hidden">
+    <div className="relative bg-gradient-to-r from-purple-600 to-blue-600 h-screen text-white overflow-hidden z-0">
       {/* Background Image with overlay */}
       <div className="absolute inset-0">
         <img
@@ -14,7 +14,7 @@ const HeroSection = () => {
       </div>
 
       {/* Foreground content */}
-      <div className="relative z-10 flex flex-col justify-center items-center h-full text-center px-4">
+      <div className="relative flex flex-col justify-center items-center h-full text-center px-4">
         <h1 className="text-5xl font-bold leading-tight mb-4">
           Welcome to C. J. Development
         </h1>

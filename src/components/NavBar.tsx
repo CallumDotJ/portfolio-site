@@ -1,46 +1,73 @@
-import { Link, useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 
 function NavBar() {
   const location = useLocation();
+  const currentPath = location.pathname;
 
   return (
-    <nav className="fixed top-0 left-0 w-full bg-gray-300 shadow-md z-50">
-      <div className="max-w-7xl mx-auto flex justify-between items-center h-16 px-4">
-        <div className="text-xl font-bold">C.J. Development</div>
-        <div className="space-x-6 hidden md:flex">
-          <Link
-            to="/"
-            className={`${
-              location.pathname === "/"
-                ? "text-blue-600 font-semibold"
-                : "text-gray-700"
-            } hover:text-blue-600`}
-          >
-            Home
-          </Link>
-          <Link
-            to="/services"
-            className={`${
-              location.pathname === "/services"
-                ? "text-blue-600 font-semibold"
-                : "text-gray-700"
-            } hover:text-blue-600`}
-          >
-            Services
-          </Link>
-          <Link
-            to="/contact"
-            className={`${
-              location.pathname === "/contact"
-                ? "text-blue-600 font-semibold"
-                : "text-gray-700"
-            } hover:text-blue-600`}
-          >
-            Contact
-          </Link>
+    <>
+      {/* Top contact bar */}
+
+      {/* Main Header */}
+      <header className="text-white px-0 mx-0 top-0 bg-gray-400">
+        <div className="flex flex-col items-center w-full">
+          {/* Logo */}
+          <img
+            src={"logo.png"}
+            className="w-full max-w-[150px] sm:max-w-[200px] md:max-w-[250px] h-auto object-cover"
+            alt="Logo"
+          />
+
+          {/* Navigation Links - desktop only */}
+          <ul className="md:flex justify-evenly text-white text-base font-medium w-full p-0 m-0">
+            <li className="flex-1">
+              <a
+                href="/"
+                style={{ textDecoration: "none" }}
+                className={
+                  "block w-full text-center no-underline py-3 border border-black  transition " +
+                  (currentPath === "/"
+                    ? "bg-black text-white"
+                    : "text-black hover:bg-white hover:text-black")
+                }
+              >
+                Home
+              </a>
+            </li>
+            <li className="flex-1">
+              <a
+                href="/services"
+                style={{ textDecoration: "none" }}
+                className={
+                  "block w-full text-center no-underline py-3 border border-black  transition " +
+                  (currentPath === "/portfolio"
+                    ? "bg-black text-white"
+                    : "text-black hover:bg-white hover:text-black")
+                }
+              >
+                Portfolio
+              </a>
+            </li>
+            <li className="flex-1">
+              <a
+                href="/contact"
+                style={{ textDecoration: "none" }}
+                className={
+                  "block w-full text-center no-underline py-3 border border-black  transition " +
+                  (currentPath === "/contact"
+                    ? "bg-black text-white"
+                    : "text-black hover:bg-white hover:text-black")
+                }
+              >
+                Contact
+              </a>
+            </li>
+          </ul>
+
+          {/* Mobile menu button */}
         </div>
-      </div>
-    </nav>
+      </header>
+    </>
   );
 }
 
