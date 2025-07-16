@@ -12,9 +12,11 @@ function NewNavBar() {
           <div className="flex py-11 space-x-4 items-center">
             <a
               href="/"
-              style={{ textDecoration: "none" }}
               className={
-                "block w-full text-center no-underline  border-black  transition font-semibold"
+                "block w-full text-center  border-black  transition font-semibold " +
+                (currentPath === "/"
+                  ? "underline underline-offset-5"
+                  : "no-underline")
               }
             >
               Home
@@ -22,19 +24,23 @@ function NewNavBar() {
             <div className="border-l-2 h-6 border-gray-400"></div>
             <a
               href="/services"
-              style={{ textDecoration: "none" }}
               className={
-                "block w-full text-center no-underline   border-black  transition font-semibold"
+                "block w-full text-center    border-black  transition font-semibold " +
+                (currentPath === "/services"
+                  ? "underline underline-offset-5"
+                  : "no-underline")
               }
             >
-              Portfolio
+              Services
             </a>
             <div className="border-l-2 h-6 border-gray-400"></div>
             <a
               href="/contact"
-              style={{ textDecoration: "none" }}
               className={
-                "block w-full text-center no-underline   border-black  transition font-semibold"
+                "block w-full text-center  border-black  transition font-semibold " +
+                (currentPath === "/contact"
+                  ? "underline underline-offset-5"
+                  : "no-underline")
               }
             >
               Contact
