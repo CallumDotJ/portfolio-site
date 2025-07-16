@@ -39,7 +39,7 @@ export default function Home() {
     <>
       <HeroSection></HeroSection>
       {/* Welcome Section */}
-      <div className="px-4 bg-gradient-to-b from-gray-200 to-gray-500">
+      <div className="px-4 bg-gradient-to-b from-gray-300 to-gray-500">
         <section id="welcome">
           <div className="flex flex-col justify-start w-full px-4 pt-10">
             <div className="flex flex-col-reverse md:flex-row items-center justify-center md:p-10 gap-10">

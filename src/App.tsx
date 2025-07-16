@@ -4,11 +4,12 @@ import NavBar from "./components/NavBar";
 import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Projects from "./pages/Projects";
+import NewNavBar from "./components/NavBar copy";
 
 export default function App() {
   return (
     <>
-      <NavBar />
+      <NewNavBar />
       <main className="">
         <Routes>
           <Route path="/" element={<Home />} />

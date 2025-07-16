@@ -47,7 +47,7 @@ export default function Services() {
   return (
     <>
       {/* Top Margin Div */}
-      <div className="py-20 px-5 bg-gradient-to-b from-gray-200 to-gray-500">
+      <div className="py-30 px-5 bg-gradient-to-b from-gray-300 to-gray-500">
         <div className="flex flex-col justify-center items-center space-y-15">
           <div className="flex flex-col sm:flex-row justify-evenly items-center space-x-30">
             <PriceBox

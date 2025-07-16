@@ -5,7 +5,7 @@ function ProjectExample() {
         <img
           src="code.jpg"
           alt="Visual"
-          className="w-full h-full object-cover border-2 rounded-2xl"
+          className="w-full h-full object-cover  rounded-2xl"
         />
       </div>
     </>
