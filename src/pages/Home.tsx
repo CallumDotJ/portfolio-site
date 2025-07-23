@@ -3,6 +3,7 @@ import Card from "../components/Card";
 import HeroSection from "../components/HeroSection";
 import "animate.css";
 import { motion } from "framer-motion";
+import Divider from "../components/Divider";
 
 const whyUs = [
   {
@@ -55,7 +56,7 @@ export default function Home() {
                 </p>
                 <div className="mt-15 flex flex-col items-center justify-evenly sm:flex-row sm:justify-baseline gap-4">
                   <Link to="/contact">
-                    <button className="bg-black text-white px-4 py-2 hover:bg-gray-400 w-40 border rounded-2xl">
+                    <button className="bg-black text-white px-4 py-2 hover:bg-gray-400 w-40 border rounded-2xl ">
                       Contact
                     </button>
                   </Link>
@@ -73,6 +74,9 @@ export default function Home() {
                 alt="Developer working"
               />
             </div>
+          </div>
+          <div className="md:py-20 md:px-40 px-8 pt-20">
+            <Divider />
           </div>
         </section>
         {/* Services Section - now properly pushed below */}
@@ -100,6 +104,9 @@ export default function Home() {
           </Link>
           {/* Add service cards or text here */}
         </div>
+        <div className="md:py-20 md:px-40 px-8 pt-20">
+          <Divider />
+        </div>
         {/*About me section*/}
         <div className="mt-5">
           <h1 className="text-center font-bold text-3xl">About Me</h1>
@@ -119,6 +126,9 @@ export default function Home() {
               results — every time.
             </p>
           </div>
+        </div>
+        <div className="md:py-20 md:px-40 px-8 pt-20">
+          <Divider />
         </div>
         <section className="mt-5">
           <div>
