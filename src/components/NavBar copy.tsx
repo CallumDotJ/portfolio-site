@@ -6,8 +6,8 @@ function NewNavBar() {
 
   return (
     <>
-      <header className="px-20 bg-gray-300">
-        <div className="flex h-30 justify-center w-full bg-gray-300 space-x-3 md:space-x-100 text-gray-800 border-b ">
+      <header className="px-20 bg-gray-500 shadow">
+        <div className="flex h-30 justify-center w-full bg-gray-500 space-x-3 md:space-x-100 text-gray-800 border-b shadow ">
           <img src="logo.png" className="object-cover "></img>
           <div className="flex py-11 space-x-4 items-center">
             <a

@@ -17,7 +17,9 @@ function Card(props: CardProps) {
         <div className="flex flex-col md:flex-row items-center md:items-start">
           {/* Text Section */}
           <div className="p-6 flex-1">
-            <h3 className="text-2xl font-bold mb-14">{props.title}</h3>
+            <h3 className="text-2xl font-bold mb-14 text-black">
+              {props.title}
+            </h3>
             <ul className="list-disc pl-5 space-y-3 text-gray-700 ">
               {props.bullets.map((point, i) => (
                 <li key={i}>{point}</li>

@@ -16,7 +16,7 @@ const HeroSection = () => {
       {/* Foreground content */}
       <div className="relative flex flex-col justify-center items-center h-full text-center px-4">
         <h1 className="text-5xl font-bold leading-tight mb-4">
-          Welcome to C. J. Development
+          C. J. Development
         </h1>
         <p className="text-lg text-gray-300 mb-8">
           Discover how we can transform your business.

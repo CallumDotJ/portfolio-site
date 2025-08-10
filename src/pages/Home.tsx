@@ -40,9 +40,9 @@ export default function Home() {
     <>
       <HeroSection></HeroSection>
       {/* Welcome Section */}
-      <div className="px-4 bg-gradient-to-b from-gray-300 to-gray-500">
+      <div className="text-white bg-black">
         <section id="welcome">
-          <div className="flex flex-col justify-start w-full px-4 pt-10">
+          <div className="flex flex-col justify-start w-full px-4 py-20 bg-black ">
             <div className="flex flex-col-reverse md:flex-row items-center justify-center md:p-10 gap-10">
               {/* Text Content */}
               <div className="w-full md:max-w-2xl text-center md:text-left">
@@ -56,12 +56,12 @@ export default function Home() {
                 </p>
                 <div className="mt-15 flex flex-col items-center justify-evenly sm:flex-row sm:justify-baseline gap-4">
                   <Link to="/contact">
-                    <button className="bg-black text-white px-4 py-2 hover:bg-gray-400 w-40 border rounded-2xl ">
+                    <button className="bg-cyan-300 text-black px-4 py-2 hover:bg-gray-400 w-40 rounded-2xl ">
                       Contact
                     </button>
                   </Link>
                   <Link to="/projects">
-                    <button className="bg-black text-white px-4 py-2 hover:bg-gray-400 w-40 rounded-2xl">
+                    <button className="bg-cyan-300  text-black px-4 py-2 hover:bg-gray-400 w-40 rounded-2xl">
                       Projects
                     </button>
                   </Link>
@@ -70,17 +70,14 @@ export default function Home() {
               {/* Image */}
               <img
                 src="/code.jpg"
-                className="w-full max-w-sm md:w-96 h-auto border rounded-2xl"
+                className="w-full max-w-sm md:w-96 h-auto rounded-2xl"
                 alt="Developer working"
               />
             </div>
           </div>
-          <div className="md:py-20 md:px-40 px-8 pt-20">
-            <Divider />
-          </div>
         </section>
         {/* Services Section - now properly pushed below */}
-        <div className="mt-10 md:p-10 p-10 text-center ">
+        <div className=" md:p-20 p-10 text-center    ">
           <h1 className="text-3xl font-bold mb-4 ">Services</h1>
           <p className="text-lg text-center font-semibold">
             Here’s what I can help you with...
@@ -98,39 +95,16 @@ export default function Home() {
             </ul>
           </div>
           <Link to="/services">
-            <button className="border-0 bg-black text-white p-2 mt-3 w-40 rounded-2xl text-center hover:bg-gray-400">
+            <button className="border-0 bg-cyan-300  text-black p-2 mt-3 w-40 rounded-2xl text-center hover:bg-gray-400">
               Services
             </button>
           </Link>
           {/* Add service cards or text here */}
         </div>
-        <div className="md:py-20 md:px-40 px-8 pt-20">
-          <Divider />
-        </div>
+
         {/*About me section*/}
-        <div className="mt-5">
-          <h1 className="text-center font-bold text-3xl">About Me</h1>
-          <div className="md:max-w-6xl max-h-xl mx-auto p-4 flex flex-col text-left">
-            <h2 className="font-semibold mt-3 mb-1 text-2xl">Callum Jackson</h2>
-            <p className="font-semibold italic mb-3">
-              Software Engineer (Southport, UK)
-            </p>
-            <p>
-              As a dedicated software engineer, I specialise in building fast,
-              modern websites and mobile applications. My focus is on helping
-              upcoming brands gain online exposure through tailored solutions
-              that align with their vision and goals.
-            </p>
-            <p>
-              I take pride in delivering clean, scalable code and professional
-              results — every time.
-            </p>
-          </div>
-        </div>
-        <div className="md:py-20 md:px-40 px-8 pt-20">
-          <Divider />
-        </div>
-        <section className="mt-5">
+
+        <section className="pt-20 ">
           <div>
             <h1 className="text-center font-bold text-3xl mb-6">Why Us?</h1>
           </div>
@@ -154,7 +128,7 @@ export default function Home() {
 
             <Link to="/services ">
               <motion.button
-                className="text-white bg-black px-5 py-3 rounded-lg flex items-center gap-2"
+                className="bg-cyan-300  text-black px-5 py-3 rounded-lg flex items-center gap-2"
                 animate={{
                   x: [0, -3, 3, -2, 2, 0],
                 }}
