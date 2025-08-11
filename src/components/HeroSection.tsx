@@ -26,7 +26,7 @@ const HeroSection = () => {
           smooth={true}
           duration={500}
           offset={-40}
-          className="bg-yellow-400 text-gray-900 hover:bg-yellow-300 py-2 px-6 rounded-full text-lg font-semibold transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg"
+          className="bg-cyan-300 text-gray-900 hover:bg-cyan-600 py-2 px-6 rounded-full text-lg font-semibold transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg"
         >
           Get Started
         </Link>

@@ -1,27 +1,29 @@
-interface PriceBoxProps {
+// In PriceBox.tsx or wherever it is defined:
+type PriceBoxProps = {
   packageName: string;
   price: string;
   packageItems: string[];
-}
+  className?: string; // add this
+};
 
-function PriceBox(props: PriceBoxProps) {
+export default function PriceBox({
+  packageName,
+  price,
+  packageItems,
+  className,
+}: PriceBoxProps) {
   return (
-    <>
-      <div className=" h-80 w-100 rounded-xl flex flex-col p-3 text-center items-center justify-evenly">
-        <h2 className="text-2xl font-bold  decoration-1">
-          {props.packageName}
-        </h2>
-        <h1 className="">
-          from <span className="text-2xl">£{props.price}</span>
-        </h1>
-        <ul className="list-none text-xs mt-6 text-start pl-2">
-          {props.packageItems.map((point, i) => (
-            <li key={i}>- {point}</li>
-          ))}
-        </ul>
-      </div>
-    </>
+    <div
+      className={`bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition ${className}`}
+    >
+      {/* your existing content */}
+      <h4 className="text-xl font-bold mb-2 text-white">{packageName}</h4>
+      <p className="text-gray-400 text-sm mb-4">${price}</p>
+      <ul className="list-disc list-inside text-gray-400 space-y-1">
+        {packageItems.map((item, i) => (
+          <li key={i}>{item}</li>
+        ))}
+      </ul>
+    </div>
   );
 }
-
-export default PriceBox;

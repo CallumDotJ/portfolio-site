@@ -6,8 +6,8 @@ function NewNavBar() {
 
   return (
     <>
-      <header className="px-20 bg-gray-500 shadow">
-        <div className="flex h-30 justify-center w-full bg-gray-500 space-x-3 md:space-x-100 text-gray-800 border-b shadow ">
+      <header className="px-20 bg-black shadow">
+        <div className="flex h-30 justify-center w-full space-x-3 md:space-x-100 text-white">
           <img src="logo.png" className="object-cover "></img>
           <div className="flex py-11 space-x-4 items-center">
             <a
@@ -15,7 +15,7 @@ function NewNavBar() {
               className={
                 "block w-full text-center  border-black  transition font-semibold " +
                 (currentPath === "/"
-                  ? "underline underline-offset-5"
+                  ? "underline underline-offset-5 decoration-cyan-300"
                   : "no-underline")
               }
             >
@@ -27,7 +27,7 @@ function NewNavBar() {
               className={
                 "block w-full text-center    border-black  transition font-semibold " +
                 (currentPath === "/services"
-                  ? "underline underline-offset-5"
+                  ? "underline underline-offset-5 decoration-cyan-300"
                   : "no-underline")
               }
             >
@@ -39,7 +39,7 @@ function NewNavBar() {
               className={
                 "block w-full text-center  border-black  transition font-semibold " +
                 (currentPath === "/contact"
-                  ? "underline underline-offset-5"
+                  ? "underline underline-offset-5 decoration-cyan-300"
                   : "no-underline")
               }
             >

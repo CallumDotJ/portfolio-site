@@ -9,28 +9,31 @@ const whyUs = [
   {
     title: "We Design",
     bullets: [
-      "Clean, modern layouts tailored to your brand",
-      "Mobile-first design that looks great on all devices",
-      "Built to convert visitors into customers",
-      "Visually consistent and professional presentation",
+      "Craft visually stunning, modern layouts meticulously tailored to reflect your unique brand identity.",
+      "Implement mobile-first, responsive designs that deliver seamless experiences across all devices and screen sizes.",
+      "Create intuitive user interfaces focused on driving engagement and converting visitors into loyal customers.",
+      "Ensure consistent, polished aesthetics that convey professionalism and build trust with your audience.",
+      "Incorporate the latest UX/UI best practices to enhance usability and customer satisfaction.",
     ],
   },
   {
     title: "We Deliver",
     bullets: [
-      "Fast loading speeds for a smooth user experience",
-      "Fully responsive across phones, tablets, and desktops",
-      "Reliable, standards-compliant code",
-      "Quick turnaround times — on budget and on schedule",
+      "Develop fast-loading, high-performance websites optimized to minimize bounce rates and maximize conversions.",
+      "Guarantee fully responsive functionality across smartphones, tablets, laptops, and desktops for maximum reach.",
+      "Write clean, reliable, and standards-compliant code to ensure cross-browser compatibility and scalability.",
+      "Maintain transparent communication with quick turnaround times — delivering projects on budget and ahead of schedule.",
+      "Utilize robust testing and quality assurance processes to provide flawless, bug-free results.",
     ],
   },
   {
     title: "We Ensure",
     bullets: [
-      "SEO-optimised pages that rank on Google",
-      "Meta tags, keywords, and schema in place",
-      "Performance and accessibility best practices",
-      "Tools for analytics and tracking built in",
+      "Optimize your site for SEO using strategic keyword research, meta tag implementation, and schema markup to boost search rankings.",
+      "Enhance website performance and accessibility to deliver exceptional experiences to all users, including those with disabilities.",
+      "Integrate powerful analytics and tracking tools to monitor user behavior, measure ROI, and inform data-driven decisions.",
+      "Provide ongoing support and maintenance to keep your website secure, up-to-date, and evolving with your business needs.",
+      "Adopt industry best practices for website security, protecting your data and users from emerging threats.",
     ],
   },
 ];
@@ -42,60 +45,123 @@ export default function Home() {
       {/* Welcome Section */}
       <div className="text-white bg-black">
         <section id="welcome">
-          <div className="flex flex-col justify-start w-full px-4 py-20 bg-black ">
-            <div className="flex flex-col-reverse md:flex-row items-center justify-center md:p-10 gap-10">
+          <div className="flex flex-col justify-start w-full px-4 py-20 bg-black">
+            <div className="flex flex-col-reverse md:flex-row items-stretch md:p-10 gap-10">
               {/* Text Content */}
-              <div className="w-full md:max-w-2xl text-center md:text-left">
-                <h3 className="font-bold text-3xl mb-6">C.J. Development</h3>
-                <p className="font-semibold mb-4">
-                  Modern, high-performance websites for growing businesses
+              <div className="w-full md:w-1/2 text-center md:text-left flex flex-col justify-center">
+                <h3 className="font-extrabold text-4xl mb-6 text-white">
+                  C.J. Development
+                </h3>
+                <p className="font-semibold mb-4 text-gray-300 text-lg">
+                  Delivering modern, high-performance websites tailored for
+                  growing businesses.
                 </p>
-                <p className="font-semibold">
-                  I build custom websites and mobile applications that are fast,
-                  responsive, and built to convert.
+                <p className="font-medium text-gray-400 mb-8">
+                  I craft custom websites and mobile applications that are fast,
+                  responsive, and designed to convert visitors into customers.
                 </p>
-                <div className="mt-15 flex flex-col items-center justify-evenly sm:flex-row sm:justify-baseline gap-4">
+                <div className="mt-6 flex flex-col items-center sm:flex-row gap-6">
                   <Link to="/contact">
-                    <button className="bg-cyan-300 text-black px-4 py-2 hover:bg-gray-400 w-40 rounded-2xl ">
-                      Contact
+                    <button className="bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 w-40 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+                      Get In Touch
                     </button>
                   </Link>
                   <Link to="/projects">
-                    <button className="bg-cyan-300  text-black px-4 py-2 hover:bg-gray-400 w-40 rounded-2xl">
-                      Projects
+                    <button className="bg-transparent border border-cyan-400 text-cyan-400 px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 hover:text-black w-40 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+                      See Projects
                     </button>
                   </Link>
                 </div>
               </div>
-              {/* Image */}
-              <img
-                src="/code.jpg"
-                className="w-full max-w-sm md:w-96 h-auto rounded-2xl"
-                alt="Developer working"
-              />
+
+              {/* Image Section */}
+              <div className="w-full md:w-1/2 relative min-h-[300px] md:min-h-[500px]">
+                <img
+                  src="/code.jpg"
+                  alt="Developer working"
+                  className="w-full h-full object-cover [clip-path:polygon(8%_0,100%_0,100%_100%,0%_100%)]"
+                />
+              </div>
             </div>
           </div>
         </section>
         {/* Services Section - now properly pushed below */}
         <div className=" md:p-20 p-10 text-center    ">
           <h1 className="text-3xl font-bold mb-4 ">Services</h1>
-          <p className="text-lg text-center font-semibold">
+          <p className="text-lg text-center font-semibold mb-8 text-white">
             Here’s what I can help you with...
           </p>
-          <div className="flex flex-col justify-center md:flex-row md:justify-evenly space-x-20 pt-2.5 pb-2">
-            <ul className="list-disc space-y-1 text-start">
-              <li>Custom Website Development</li>
-              <li>Custom Application Development</li>
-              <li>Website Management</li>
-            </ul>
-            <ul className="list-disc space-y-1 text-start">
-              <li>Website Design</li>
-              <li>Mobile Application Design</li>
-              <li>SEO Optimisation</li>
-            </ul>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 px-4">
+            {/* Card 1 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                Custom Website Development
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Fully tailored websites built with modern technologies for
+                performance and scalability.
+              </p>
+            </div>
+
+            {/* Card 2 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                Custom Application Development
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Bespoke web and mobile applications to meet your unique business
+                requirements.
+              </p>
+            </div>
+
+            {/* Card 3 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                Website Management
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Ongoing updates, security, and performance monitoring so your
+                site runs smoothly.
+              </p>
+            </div>
+
+            {/* Card 4 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                Website Design
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Modern, user-friendly designs focused on aesthetics and
+                usability.
+              </p>
+            </div>
+
+            {/* Card 5 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                Mobile Application Design
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Engaging, intuitive mobile interfaces that enhance user
+                experience.
+              </p>
+            </div>
+
+            {/* Card 6 */}
+            <div className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition">
+              <h4 className="text-xl font-bold mb-2 text-white">
+                SEO Optimisation
+              </h4>
+              <p className="text-gray-400 text-sm">
+                Improve search rankings and drive more organic traffic to your
+                website.
+              </p>
+            </div>
           </div>
+
           <Link to="/services">
-            <button className="border-0 bg-cyan-300  text-black p-2 mt-3 w-40 rounded-2xl text-center hover:bg-gray-400">
+            <button className="border-0 bg-cyan-300  text-black p-2 mt-3 w-40 rounded-2xl text-center hover:bg-cyan-600 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
               Services
             </button>
           </Link>
@@ -104,18 +170,60 @@ export default function Home() {
 
         {/*About me section*/}
 
-        <section className="pt-20 ">
-          <div>
-            <h1 className="text-center font-bold text-3xl mb-6">Why Us?</h1>
-          </div>
-          <div className="flex flex-col space-y-8 items-center justify-evenly p-5 mb-10">
-            {whyUs.map((currentWhy, i) => (
-              <Card
-                key={i}
-                title={currentWhy.title}
-                bullets={currentWhy.bullets}
+        <section className="bg-black py-20 px-6 md:px-20 text-white max-w-7xl mx-auto">
+          <h2 className="text-4xl font-extrabold text-center mb-8">
+            More Than Code — We Build Your Digital Future
+          </h2>
+          <p className="text-center max-w-3xl mx-auto mb-16 text-gray-300">
+            We combine creativity, technology, and strategy to craft websites
+            and apps that don't just look great but drive measurable business
+            growth.
+          </p>
+
+          <div className="grid gap-12 md:grid-cols-3">
+            <div className="flex flex-col items-center text-center">
+              <svg
+                className="w-12 h-12 mb-4 text-cyan-400" /* your design icon */
               />
-            ))}
+              <h3 className="text-xl font-semibold mb-2">
+                Design with Purpose
+              </h3>
+              <p className="text-gray-400 max-w-sm">
+                Clean, intuitive designs tailored to your brand and optimized
+                for conversion.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center">
+              <svg
+                className="w-12 h-12 mb-4 text-cyan-400" /* performance icon */
+              />
+              <h3 className="text-xl font-semibold mb-2">Built to Perform</h3>
+              <p className="text-gray-400 max-w-sm">
+                Lightning-fast, reliable code that ensures smooth user
+                experiences across all devices.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center">
+              <svg
+                className="w-12 h-12 mb-4 text-cyan-400" /* trust/security icon */
+              />
+              <h3 className="text-xl font-semibold mb-2">Trusted Partner</h3>
+              <p className="text-gray-400 max-w-sm">
+                Ongoing support, SEO best practices, and analytics integrations
+                to help your business grow.
+              </p>
+            </div>
+          </div>
+
+          <div className="text-center mt-16">
+            <a
+              href="/contact"
+              className="inline-block bg-cyan-400 text-black font-bold px-8 py-3 rounded-lg hover:bg-cyan-600 transition"
+            >
+              Let’s Talk About Your Project
+            </a>
           </div>
         </section>
 
