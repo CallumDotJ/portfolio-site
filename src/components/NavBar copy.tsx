@@ -35,6 +35,18 @@ function NewNavBar() {
             </a>
             <div className="border-l-2 h-6 border-gray-400"></div>
             <a
+              href="/projects"
+              className={
+                "block w-full text-center    border-black  transition font-semibold " +
+                (currentPath === "/projects"
+                  ? "underline underline-offset-5 decoration-cyan-300"
+                  : "no-underline")
+              }
+            >
+              Portfolio
+            </a>
+            <div className="border-l-2 h-6 border-gray-400"></div>
+            <a
               href="/contact"
               className={
                 "block w-full text-center  border-black  transition font-semibold " +

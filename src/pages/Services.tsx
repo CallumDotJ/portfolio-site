@@ -1,118 +1,132 @@
-import PriceBox from "../components/PriceBox";
-import ProjectExample from "../components/ProjectExample";
-
-const websitePackage = {
-  packageName: "Starter Website",
-  price: "399",
-  description:
-    "Perfect for small businesses and personal projects, this package offers a sleek and functional web presence.",
-  packageItems: [
-    "Modern, responsive design",
-    "Up to 4 custom pages (e.g. Home, About, Services, Contact)",
-    "Mobile-friendly layout",
-    "Basic SEO setup",
-    "Contact form integration",
-    "Smooth scroll and transitions",
-    "Deployed to your domain",
-  ],
-};
-
-const proWebPackage = {
-  packageName: "Pro Website",
-  price: "549",
-  description:
-    "For growing businesses needing a robust, feature-rich website with advanced customization and analytics.",
-  packageItems: [
-    "Custom high-end design with branding",
-    "Up to 8 pages with content",
-    "Advanced animations and scroll effects",
-    "Blog or CMS integration",
-    "Live chat or chatbot setup",
-    "Google Analytics integration",
-    "Optimised for speed and SEO",
-  ],
-};
-
-const appPackage = {
-  packageName: "Mobile Application",
-  price: "899",
-  description:
-    "Build your brand’s presence on iOS and Android with custom-designed, high-performance mobile applications.",
-  packageItems: [
-    "Cross-platform (iOS & Android)",
-    "Custom UI/UX design for mobile",
-    "User authentication (login/signup)",
-    "Push notifications",
-    "API/database integration",
-    "Offline mode where needed",
-    "Deployed to App Store & Google Play",
-  ],
-};
+import { Code, Smartphone, Search, Wrench, Layout, Globe } from "lucide-react";
 
 export default function Services() {
+  const services = [
+    {
+      title: "Custom Website Development",
+      icon: <Globe className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Tailored websites designed for performance, scalability, and your brand’s unique needs.",
+      price: "From £300",
+      features: [
+        "Responsive on all devices",
+        "SEO-friendly structure",
+        "Fast loading speeds",
+        "Clean, maintainable code",
+      ],
+    },
+    {
+      title: "Web Application Development",
+      icon: <Code className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Bespoke web apps built to power your operations and engage users effectively.",
+      price: "From £450",
+      features: [
+        "Custom backend systems",
+        "Secure authentication",
+        "Real-time features",
+        "Scalable architecture",
+      ],
+    },
+    {
+      title: "Mobile Application Development",
+      icon: <Smartphone className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Cross-platform mobile apps with sleek UI and high performance.",
+      price: "From £500",
+      features: [
+        "iOS & Android compatible",
+        "Optimised performance",
+        "User-friendly design",
+        "Integration with APIs",
+      ],
+    },
+    {
+      title: "Website Maintenance & Support",
+      icon: <Wrench className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Keep your site secure, fast, and up-to-date with ongoing maintenance.",
+      price: "From £25/mo",
+      features: [
+        "Security updates",
+        "Performance monitoring",
+        "Content updates",
+        "Bug fixes",
+      ],
+    },
+    {
+      title: "UI/UX Design",
+      icon: <Layout className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Intuitive and visually stunning interfaces to delight your users.",
+      price: "From £150",
+      features: [
+        "Wireframes & prototypes",
+        "Pixel-perfect designs",
+        "User testing",
+        "Accessibility-focused",
+      ],
+    },
+    {
+      title: "SEO Optimisation",
+      icon: <Search className="w-10 h-10 text-cyan-400" />,
+      description:
+        "Boost your visibility and reach the right audience organically.",
+      price: "From £100",
+      features: [
+        "Keyword research",
+        "Meta & schema optimisation",
+        "Technical SEO audits",
+        "Speed improvements",
+      ],
+    },
+  ];
+
   return (
-    <div className="bg-black text-white py-20 px-6 md:px-28 min-h-screen">
-      <h1 className="text-5xl font-extrabold mb-16 max-w-5xl mx-auto text-left">
-        Explore Our Packages
+    <div className="bg-black text-white py-20 px-6 md:px-20">
+      <h1 className="text-5xl font-extrabold text-center mb-16">
+        Our Services
       </h1>
 
-      <div className="space-y-32 max-w-7xl mx-auto">
-        {/* Starter Website */}
-        <section className="flex flex-col md:flex-row items-center md:items-start gap-16">
-          <div className="flex-1 max-w-xl">
-            <h2 className="text-3xl font-bold mb-3">
-              {websitePackage.packageName}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
+        {services.map((service, index) => (
+          <div
+            key={index}
+            className="bg-zinc-900 rounded-2xl p-8 border border-zinc-800 hover:border-cyan-400 transition-all group"
+          >
+            <div className="mb-6">{service.icon}</div>
+            <h2 className="text-2xl font-bold mb-1 group-hover:text-cyan-400 transition">
+              {service.title}
             </h2>
-            <p className="text-cyan-400 mb-5">{websitePackage.description}</p>
-            <PriceBox
-              packageItems={websitePackage.packageItems}
-              packageName=""
-              price={websitePackage.price}
-              className="!p-0 bg-transparent border-0 shadow-none"
-            />
+            <p className="text-gray-400 mb-2">{service.description}</p>
+            <p className="text-cyan-400 font-semibold mb-6">{service.price}</p>
+            <ul className="space-y-2 text-gray-400">
+              {service.features.map((feature, i) => (
+                <li key={i} className="flex items-start gap-2">
+                  <span className="text-cyan-400">•</span>
+                  {feature}
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className="flex-1 max-w-xl">
-            <ProjectExample />
-          </div>
-        </section>
+        ))}
+      </div>
 
-        {/* Pro Website */}
-        <section className="flex flex-col md:flex-row-reverse items-center md:items-start gap-16">
-          <div className="flex-1 max-w-xl">
-            <h2 className="text-3xl font-bold mb-3">
-              {proWebPackage.packageName}
-            </h2>
-            <p className="text-cyan-400 mb-5">{proWebPackage.description}</p>
-            <PriceBox
-              packageItems={proWebPackage.packageItems}
-              packageName=""
-              price={proWebPackage.price}
-              className="!p-0 bg-transparent border-0 shadow-none"
-            />
-          </div>
-          <div className="flex-1 max-w-xl">
-            <ProjectExample />
-          </div>
-        </section>
-
-        {/* Mobile Application */}
-        <section className="flex flex-col md:flex-row items-center md:items-start gap-16">
-          <div className="flex-1 max-w-xl">
-            <h2 className="text-3xl font-bold mb-3">
-              {appPackage.packageName}
-            </h2>
-            <p className="text-cyan-400 mb-5">{appPackage.description}</p>
-            <PriceBox
-              packageItems={appPackage.packageItems}
-              packageName=""
-              price={appPackage.price}
-              className="!p-0 bg-transparent border-0 shadow-none"
-            />
-          </div>
-          <div className="flex-1 max-w-xl">
-            <ProjectExample />
-          </div>
-        </section>
+      {/* CTA Section */}
+      <div className="mt-20 text-center max-w-3xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          Ready to Start Your Project?
+        </h2>
+        <p className="text-gray-400 mb-8">
+          Whether you need a stunning website, a custom app, or ongoing support,
+          I offer affordable packages to help your business grow.
+        </p>
+        <a
+          href="/contact"
+          className="inline-block bg-cyan-400 text-black font-semibold px-8 py-4 rounded-full hover:bg-cyan-300 transition"
+        >
+          Get Your Free Quote
+        </a>
       </div>
     </div>
   );
