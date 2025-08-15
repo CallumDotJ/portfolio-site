@@ -125,7 +125,7 @@ const faqData = [
   {
     question: "How long does it take to build a website?",
     answer:
-      "Typically, small to medium websites take between 2 to 6 weeks depending on complexity and requirements.",
+      "Typically, small to medium websites take between 1 to 6 weeks depending on complexity and requirements.",
   },
   {
     question: "Do you offer custom designs or use templates?",
@@ -248,15 +248,86 @@ export default function Home() {
               </div>
             ))}
           </div>
-
-          <div className="text-center mt-12">
-            <Link to="/contact">
-              <button className="bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 transition">
-                Request a Quote
-              </button>
-            </Link>
-          </div>
         </div>
+
+        <div className="text-center mt-0">
+          <Link to="/contact">
+            <button className="bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 transition">
+              Request a Quote
+            </button>
+          </Link>
+        </div>
+
+        {/* Why Choose Us Section */}
+        <section className=" py-20 px-6 md:px-20 text-white max-w-7xl mx-auto">
+          <h2 className="text-4xl font-extrabold text-center mb-12">
+            Why Choose C.J. Development?
+          </h2>
+
+          <div className="grid gap-12 md:grid-cols-3">
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Globe className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">
+                Affordable & Transparent
+              </h3>
+              <p className="text-gray-300 max-w-xs">
+                Get high-quality websites starting from just £300 — no hidden
+                costs, just value.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Code className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">
+                Latest Technologies
+              </h3>
+              <p className="text-gray-300 max-w-xs">
+                I build with modern frameworks, tools, and best practices to
+                future-proof your project.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Smartphone className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">Fast Turnaround</h3>
+              <p className="text-gray-300 max-w-xs">
+                Quick and efficient development ensures your website is live and
+                generating results faster.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Layout className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">
+                Responsive & Mobile-Friendly
+              </h3>
+              <p className="text-gray-300 max-w-xs">
+                Every project is designed to work flawlessly across all devices
+                and screen sizes.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Wrench className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">Ongoing Support</h3>
+              <p className="text-gray-300 max-w-xs">
+                I provide maintenance and updates so your website stays secure,
+                fast, and evolving with your business.
+              </p>
+            </div>
+
+            <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
+              <Search className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">
+                SEO & Performance Focused
+              </h3>
+              <p className="text-gray-300 max-w-xs">
+                Optimized for speed, search engines, and conversions to help
+                your business grow online.
+              </p>
+            </div>
+          </div>
+        </section>
 
         {/* About me section */}
         <section className="bg-black py-20 px-6 md:px-20 text-white max-w-7xl mx-auto">
@@ -316,6 +387,27 @@ export default function Home() {
           </div>
         </section>
 
+        {/* SALE / Promo Section */}
+        <section className="bg-gradient-to-r from-cyan-500 to-blue-600 text-black py-16 px-6 md:px-20 text-center rounded-2xl shadow-lg max-w-6xl mx-auto mt-12">
+          <h2 className="text-4xl font-extrabold mb-4">
+            🔥 Limited Time Offer
+          </h2>
+          <p className="text-lg font-semibold mb-6">
+            Get your professional business website starting from just
+            <span className="text-white font-bold"> £300 </span>!
+          </p>
+          <p className="max-w-2xl mx-auto text-black/90 mb-8">
+            Normally priced at £499+, this special deal gives you a fast,
+            responsive, and SEO-friendly site — perfect for small businesses
+            looking to make a big impact online without breaking the bank.
+          </p>
+          <Link to="/contact">
+            <button className="bg-black text-cyan-400 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-900 transition transform hover:scale-105 shadow-md">
+              Claim This Deal
+            </button>
+          </Link>
+        </section>
+
         {/* FAQ Section */}
         <FAQSection />
 
@@ -323,8 +415,8 @@ export default function Home() {
         <section>
           <div className="flex flex-col sm:flex-row md:pr-30 md:space-y-0 space-y-5 justify-center items-center pb-10 space-x-5 ">
             <p className="">
-              Let's have a look at the{" "}
-              <span className="font-bold">package deals</span>...
+              Let's have a look at the <span className="font-bold">deals</span>
+              ...
             </p>
 
             <Link to="/services ">

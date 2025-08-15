@@ -1,7 +1,7 @@
 // src/pages/Contact.jsx
 export default function Contact() {
   return (
-    <div className="bg-black text-white px-6 py-20 md:px-20">
+    <div className="bg-black text-white px-6 py-45 md:px-20">
       <h1 className="text-4xl font-extrabold mb-8 text-center">Contact Me</h1>
       <p className="text-center text-gray-300 mb-12">
         Let’s discuss your project and bring your ideas to life.
