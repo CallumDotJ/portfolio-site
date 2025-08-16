@@ -64,8 +64,19 @@ export default function Contact() {
   return (
     <div className="bg-black text-white px-6 py-50 md:px-20">
       <h1 className="text-4xl font-extrabold mb-8 text-center">Contact Me</h1>
-      <p className="text-center text-gray-300 mb-12">
+      <p className="text-center text-gray-300 mb-4">
         Let’s discuss your project and bring your ideas to life.
+      </p>
+
+      {/* Direct email link */}
+      <p className="text-center text-cyan-400 mb-12">
+        Or email me directly at{" "}
+        <a
+          href="mailto:caljtechnology@gmail.com"
+          className="underline hover:text-white transition"
+        >
+          caljtechnology@gmail.com
+        </a>
       </p>
 
       {/* How I Work Section */}

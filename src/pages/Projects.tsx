@@ -151,6 +151,22 @@ export default function Portfolio() {
           ))}
         </div>
       </div>
+
+      <div className="mt-20 text-center max-w-3xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          Ready to Start Your Project?
+        </h2>
+        <p className="text-gray-400 mb-8">
+          Whether you need a stunning website, a custom app, or ongoing support,
+          I offer affordable packages to help your business grow.
+        </p>
+        <a
+          href="/contact"
+          className="inline-block bg-cyan-400 text-black font-semibold px-8 py-4 rounded-full hover:bg-cyan-300 transition"
+        >
+          Get Your Free Quote
+        </a>
+      </div>
     </div>
   );
 }

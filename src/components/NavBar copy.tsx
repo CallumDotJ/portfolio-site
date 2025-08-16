@@ -37,7 +37,7 @@ function NewNavBar() {
         <img
           src="newLogo2.png"
           className={`object-cover transition-all duration-300 ${
-            isShrunk ? "md:h-12" : "md:h-24"
+            isShrunk ? "md:h-24" : "md:h-40"
           } h-full`}
           alt="Logo"
         />
