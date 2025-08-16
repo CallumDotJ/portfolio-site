@@ -11,7 +11,6 @@ export default function Portfolio() {
       tech: ["React", "Tailwind", "Framer Motion"],
       liveLink: "https://www.jjacksondecor.com/",
     },
-
     {
       title: "C.J. Development",
       description:
@@ -31,10 +30,45 @@ export default function Portfolio() {
     },
   ];
 
-  return (
-    <div className="bg-black text-white  px-6 md:px-20 py-55">
-      <h1 className="text-5xl font-extrabold text-center mb-16">My Projects</h1>
+  const skills = [
+    {
+      name: "React",
+      icon: <Code className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "Tailwind CSS",
+      icon: <Layout className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "Framer Motion",
+      icon: <Globe className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "JavaScript",
+      icon: <Smartphone className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "Git / GitHub",
+      icon: <Wrench className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "SEO",
+      icon: <Search className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "Node.js",
+      icon: <Code className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+    {
+      name: "REST APIs",
+      icon: <Globe className="w-10 h-10 mx-auto mb-2 text-cyan-400" />,
+    },
+  ];
 
+  return (
+    <div className="bg-black text-white px-6 md:px-20 py-50">
+      {/* Projects Section */}
+      <h1 className="text-5xl font-extrabold text-center mb-16">My Projects</h1>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
         {projects.map((project, index) => (
           <div
@@ -98,6 +132,24 @@ export default function Portfolio() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* Skills & Tools Section */}
+      <div className="mt-32">
+        <h1 className="text-5xl font-extrabold text-center mb-16">
+          Skills & Tools
+        </h1>
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-10 max-w-5xl mx-auto">
+          {skills.map((skill, index) => (
+            <div
+              key={index}
+              className="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 text-center hover:border-cyan-400 transition"
+            >
+              {skill.icon}
+              <p className="mt-2 font-semibold">{skill.name}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );
