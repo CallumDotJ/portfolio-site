@@ -1,44 +1,11 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import Card from "../components/Card";
+
 import HeroSection from "../components/HeroSection";
 import "animate.css";
 import { motion } from "framer-motion";
-import Divider from "../components/Divider";
-import { Code, Globe, Layout, Search, Smartphone, Wrench } from "lucide-react";
 
-const whyUs = [
-  {
-    title: "We Design",
-    bullets: [
-      "Craft visually stunning, modern layouts meticulously tailored to reflect your unique brand identity.",
-      "Implement mobile-first, responsive designs that deliver seamless experiences across all devices and screen sizes.",
-      "Create intuitive user interfaces focused on driving engagement and converting visitors into loyal customers.",
-      "Ensure consistent, polished aesthetics that convey professionalism and build trust with your audience.",
-      "Incorporate the latest UX/UI best practices to enhance usability and customer satisfaction.",
-    ],
-  },
-  {
-    title: "We Deliver",
-    bullets: [
-      "Develop fast-loading, high-performance websites optimized to minimize bounce rates and maximize conversions.",
-      "Guarantee fully responsive functionality across smartphones, tablets, laptops, and desktops for maximum reach.",
-      "Write clean, reliable, and standards-compliant code to ensure cross-browser compatibility and scalability.",
-      "Maintain transparent communication with quick turnaround times — delivering projects on budget and ahead of schedule.",
-      "Utilize robust testing and quality assurance processes to provide flawless, bug-free results.",
-    ],
-  },
-  {
-    title: "We Ensure",
-    bullets: [
-      "Optimize your site for SEO using strategic keyword research, meta tag implementation, and schema markup to boost search rankings.",
-      "Enhance website performance and accessibility to deliver exceptional experiences to all users, including those with disabilities.",
-      "Integrate powerful analytics and tracking tools to monitor user behavior, measure ROI, and inform data-driven decisions.",
-      "Provide ongoing support and maintenance to keep your website secure, up-to-date, and evolving with your business needs.",
-      "Adopt industry best practices for website security, protecting your data and users from emerging threats.",
-    ],
-  },
-];
+import { Code, Globe, Layout, Search, Smartphone, Wrench } from "lucide-react";
 
 const services = [
   {

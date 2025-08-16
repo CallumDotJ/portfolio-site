@@ -1,4 +1,3 @@
-import React from "react";
 import { Globe, Code, Smartphone, Wrench, Layout, Search } from "lucide-react";
 
 export default function Portfolio() {
