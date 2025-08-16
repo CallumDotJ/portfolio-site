@@ -4,10 +4,12 @@ import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Projects from "./pages/Projects";
 import NewNavBar from "./components/NavBar copy";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function App() {
   return (
     <>
+      <Analytics />
       <NewNavBar />
       <main className="">
         <Routes>
