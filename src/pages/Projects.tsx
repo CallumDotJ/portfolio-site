@@ -16,7 +16,7 @@ export default function Portfolio() {
         "My personal portfolio website, designed to showcase my skills and projects in the best light. Features a clean, minimal layout, smooth animations, and a responsive design that adapts beautifully to all devices.",
       image: "/projects/cjWeb.PNG",
       tech: ["React", "Tailwind", "Framer Motion"],
-      liveLink: "https://example.com",
+      liveLink: "https://www.cjdevelopment.co.uk",
     },
     {
       title: "AI Coding Education Platform (UCLan Research Project)",
