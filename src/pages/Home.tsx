@@ -174,10 +174,11 @@ export default function Home() {
                       Get In Touch
                     </button>
                   </Link>
-                  <Link to="/projects">
-                    <button className="bg-transparent border border-cyan-400 text-cyan-400 px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 hover:text-black w-40 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
-                      See Projects
-                    </button>
+                  <Link
+                    to="/projects"
+                    className="inline-block bg-transparent border border-cyan-400 text-cyan-400 px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 hover:text-black w-40 text-center transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg"
+                  >
+                    See Projects
                   </Link>
                 </div>
               </div>
@@ -345,12 +346,12 @@ export default function Home() {
           </div>
 
           <div className="text-center mt-16">
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="inline-block bg-cyan-400 text-black font-bold px-8 py-3 rounded-lg hover:bg-cyan-600 transition"
             >
               Let’s Talk About Your Project
-            </a>
+            </Link>
           </div>
         </section>
 

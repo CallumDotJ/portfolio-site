@@ -5,10 +5,12 @@ import Contact from "./pages/Contact";
 import Projects from "./pages/Projects";
 import NewNavBar from "./components/NavBar copy";
 import { Analytics } from "@vercel/analytics/react";
+import ScrollToTop from "./components/ScrollToTop";
 
 export default function App() {
   return (
     <>
+      <ScrollToTop />
       <Analytics />
       <NewNavBar />
       <main className="">
