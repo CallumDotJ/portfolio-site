@@ -78,7 +78,7 @@ const services = [
     icon: <Search className="w-10 h-10 text-cyan-400" />,
     description:
       "Boost your visibility and reach the right audience organically.",
-    price: "From £100",
+    price: "From",
     features: [
       "Keyword research",
       "Meta & schema optimisation",
@@ -212,7 +212,7 @@ export default function Home() {
                   <span>{service.title}</span>
                 </h3>
                 <p className="text-gray-400 mb-4">{service.description}</p>
-                <p className="text-cyan-400 font-semibold">{service.price}</p>
+                {/* <p className="text-cyan-400 font-semibold">{service.price}</p> */}
               </div>
             ))}
           </div>
@@ -239,7 +239,7 @@ export default function Home() {
                 Affordable & Transparent
               </h3>
               <p className="text-gray-300 max-w-xs">
-                Get high-quality websites starting from just £300 — no hidden
+                Get high-quality websites starting from just £500 — no hidden
                 costs, just value.
               </p>
             </div>
