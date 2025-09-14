@@ -125,7 +125,7 @@ export default function Portfolio() {
                       : "bg-cyan-500 text-black hover:bg-cyan-400"
                   }`}
                 >
-                  {project.highlight ? "Learn More" : "View Live"}
+                  {project.highlight ? "Coming soon..." : "View Live"}
                 </a>
               </div>
             </div>
