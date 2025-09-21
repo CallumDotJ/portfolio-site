@@ -5,7 +5,15 @@ import HeroSection from "../components/HeroSection";
 import "animate.css";
 import { motion } from "framer-motion";
 
-import { Code, Globe, Layout, Search, Smartphone, Wrench } from "lucide-react";
+import {
+  Code,
+  Globe,
+  Layout,
+  Search,
+  Smartphone,
+  Wrench,
+  Star,
+} from "lucide-react";
 
 const services = [
   {
@@ -294,6 +302,42 @@ export default function Home() {
                 your business grow online.
               </p>
             </div>
+          </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <section className="py-20 px-6 md:px-20 text-white max-w-6xl mx-auto rounded-2xl mt-12">
+          <h2 className="text-4xl font-extrabold text-center mb-12">
+            Testimonials
+          </h2>
+          <div className="bg-gray-800 border border-cyan-500/30 rounded-xl p-8 shadow-lg text-center">
+            {/* Stars */}
+            <div className="flex justify-center mb-4">
+              {[...Array(5)].map((_, i) => (
+                <Star
+                  key={i}
+                  className="text-yellow-400 fill-yellow-400 w-6 h-6"
+                />
+              ))}
+            </div>
+
+            {/* Review Text */}
+            <p className="text-lg italic text-gray-300 mb-6">
+              "Callum was brilliant to work with. Communication was great, he
+              explained everything clearly, and the site was up and running much
+              quicker than I expected.
+              <br />
+              <br />
+              The price was very affordable, and as soon as the website went
+              live, customers were already mentioning it. I’d 100% recommend
+              Callum to any small business owner looking for a reliable and
+              friendly web developer."
+            </p>
+
+            {/* Reviewer */}
+            <h4 className="font-bold text-cyan-400">
+              — J Jackson Decor & Joinery
+            </h4>
           </div>
         </section>
 
