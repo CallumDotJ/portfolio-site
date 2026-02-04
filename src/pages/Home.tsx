@@ -305,6 +305,91 @@ export default function Home() {
           </div>
         </section>
 
+        {/* Past Work / Featured Project Section */}
+        <section className="py-20 px-6 md:px-20 text-white max-w-7xl mx-auto">
+          <div className="rounded-2xl border border-cyan-500/30 bg-gradient-to-r from-cyan-500/10 to-blue-600/10 overflow-hidden">
+            <div className="grid md:grid-cols-2 gap-10 p-8 md:p-12 items-center">
+              {/* Left */}
+              <div>
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-black/40 text-xs font-bold tracking-wide mb-4">
+                  ⭐ PAST WORK / FLAGSHIP PROJECT
+                </div>
+
+                <h2 className="text-4xl font-extrabold mb-4">
+                  Auberge Brasserie Website Rebuild
+                </h2>
+
+                <p className="text-gray-300 text-lg mb-6 leading-relaxed">
+                  A full redesign + rebuild for a busy restaurant. I handled the{" "}
+                  <span className="text-white font-semibold">
+                    migration from the old website
+                  </span>
+                  , set up{" "}
+                  <span className="text-white font-semibold">
+                    hosting + ongoing maintenance
+                  </span>
+                  , and built a{" "}
+                  <span className="text-white font-semibold">
+                    mini CMS for fast updates
+                  </span>{" "}
+                  so the team can change menus/navigation without a full
+                  rebuild.
+                </p>
+
+                <div className="grid sm:grid-cols-3 gap-4 mb-8">
+                  <div className="bg-black/40 border border-white/10 rounded-xl p-4">
+                    <p className="text-sm text-gray-300">Dynamic mini CMS</p>
+                    <p className="font-bold text-white">Menus + Navigation</p>
+                  </div>
+                  <div className="bg-black/40 border border-white/10 rounded-xl p-4">
+                    <p className="text-sm text-gray-300">Migration</p>
+                    <p className="font-bold text-white">Old → New Site</p>
+                  </div>
+                  <div className="bg-black/40 border border-white/10 rounded-xl p-4">
+                    <p className="text-sm text-gray-300">Ongoing</p>
+                    <p className="font-bold text-white">Hosting & Support</p>
+                  </div>
+                </div>
+
+                <div className="flex flex-col sm:flex-row gap-4">
+                  <Link
+                    to="/projects"
+                    className="inline-flex justify-center items-center bg-cyan-400 text-black font-semibold px-8 py-3 rounded-2xl hover:bg-cyan-300 transition transform hover:scale-[1.02]"
+                  >
+                    View Projects
+                  </Link>
+
+                  {/* Optional: direct live link */}
+                  <a
+                    href="https://www.aubergebrasserie.co.uk/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex justify-center items-center bg-transparent border border-cyan-400 text-cyan-400 font-semibold px-8 py-3 rounded-2xl hover:bg-cyan-600 hover:text-black transition transform hover:scale-[1.02]"
+                  >
+                    View Live
+                  </a>
+                </div>
+              </div>
+
+              {/* Right */}
+              <div className="relative">
+                <div className="rounded-2xl overflow-hidden border border-white/10 shadow-lg">
+                  <img
+                    src="/projects/auberge.png"
+                    alt="Auberge Brasserie website preview"
+                    className="w-full h-[320px] md:h-[380px] object-cover"
+                  />
+                </div>
+
+                {/* subtle overlay label */}
+                <div className="absolute -bottom-4 left-6 bg-black/70 border border-white/10 px-4 py-2 rounded-xl text-sm text-gray-200">
+                  Restaurant website • CMS-powered menus • Maintenance included
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Testimonials Section */}
         <section className="py-20 px-6 md:px-20 text-white max-w-6xl mx-auto rounded-2xl mt-12">
           <h2 className="text-4xl font-extrabold text-center mb-12">

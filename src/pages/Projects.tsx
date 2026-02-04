@@ -11,6 +11,22 @@ import {
 export default function Portfolio() {
   const projects = [
     {
+      title: "Auberge Brasserie",
+      description:
+        "A full redesign and rebuild for a busy restaurant — built to match the in-restaurant experience. Includes a dynamic mini-CMS for quick updates (menus + navigation), full migration from the old site, and hosting/maintenance handled end-to-end.",
+      image: "/projects/auberge.png", // add your screenshot here
+      tech: ["React", "Tailwind", "Firebase", "Mini CMS", "SEO", "Hosting"],
+      liveLink: "https://www.aubergebrasserie.co.uk/",
+      caseStudyLink: "", // optional (replace when you have a case study page)
+      highlight: true,
+      stats: [
+        "Dynamic mini-CMS for fast updates",
+        "Full content migration from old website",
+        "Hosting + ongoing maintenance managed",
+      ],
+      tags: ["FLAGSHIP PROJECT", "DYNAMIC CMS", "FULL MIGRATION"],
+    },
+    {
       title: "J Jackson Decor and Joinery",
       description:
         "A clean, modern website for a local decor and joinery business. Highlights services, past projects, and contact details with a professional and easy-to-navigate design.",
@@ -34,7 +50,6 @@ export default function Portfolio() {
       image: "/projects/ai.webp",
       tech: ["React", "Tailwind", "OpenAI API", "Framer Motion"],
       liveLink: "#",
-      highlight: true,
     },
   ];
 
@@ -77,23 +92,34 @@ export default function Portfolio() {
     <div className="bg-black text-white px-6 md:px-20 py-50">
       {/* Projects Section */}
       <h1 className="text-5xl font-extrabold text-center mb-16">My Projects</h1>
+
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-7xl mx-auto">
         {projects.map((project, index) => (
           <div
             key={index}
-            className={`rounded-2xl overflow-hidden border transition-all group ${
+            className={`rounded-2xl overflow-hidden border transition-all group relative ${
               project.highlight
-                ? "bg-gradient-to-r from-cyan-500 to-blue-600 border-cyan-400 shadow-lg"
+                ? "bg-gradient-to-r from-cyan-500 to-blue-600 border-cyan-300 shadow-2xl lg:col-span-2"
                 : "bg-zinc-900 border-zinc-800 hover:border-cyan-400"
             }`}
           >
+            {/* Featured badge */}
+            {project.highlight && (
+              <div className="absolute top-4 left-4 z-10">
+                <span className="inline-flex items-center gap-2 text-xs font-bold tracking-wide px-3 py-1 rounded-full bg-black/50 border border-white/20">
+                  ⭐ FLAGSHIP PROJECT
+                </span>
+              </div>
+            )}
+
             <img
               src={project.image}
               alt={project.title}
-              className={`w-full h-48 object-cover transition ${
-                project.highlight ? "opacity-90" : "group-hover:opacity-90"
+              className={`w-full h-56 object-cover transition ${
+                project.highlight ? "opacity-95" : "group-hover:opacity-90"
               }`}
             />
+
             <div className="p-6">
               <h2
                 className={`text-2xl font-bold mb-2 transition ${
@@ -102,14 +128,28 @@ export default function Portfolio() {
               >
                 {project.title}
               </h2>
+
               <p
-                className={`mb-4 ${
+                className={`mb-4 leading-relaxed ${
                   project.highlight ? "text-gray-100" : "text-gray-400"
                 }`}
               >
                 {project.description}
               </p>
-              <div className="flex flex-wrap gap-2 mb-4">
+
+              {/* Extra “why this matters” bullets for featured project */}
+              {project.highlight && project.stats?.length > 0 && (
+                <ul className="mb-5 space-y-2 text-sm text-white/90">
+                  {project.stats.map((s, i) => (
+                    <li key={i} className="flex items-start gap-2">
+                      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-white/80" />
+                      <span>{s}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+
+              <div className="flex flex-wrap gap-2 mb-5">
                 {project.tech.map((tech, i) => (
                   <span
                     key={i}
@@ -123,7 +163,8 @@ export default function Portfolio() {
                   </span>
                 ))}
               </div>
-              <div className="flex gap-4">
+
+              <div className="flex flex-wrap gap-3">
                 <a
                   href={project.liveLink}
                   target="_blank"
@@ -134,8 +175,18 @@ export default function Portfolio() {
                       : "bg-cyan-500 text-black hover:bg-cyan-400"
                   }`}
                 >
-                  {project.highlight ? "Coming soon..." : "View Live"}
+                  View Live
                 </a>
+
+                {/* Optional second CTA for featured project */}
+                {/* {project.highlight && (
+                  <a
+                    href={project.caseStudyLink}
+                    className="px-4 py-2 rounded-lg font-semibold transition border border-white/30 hover:border-white/60 text-white"
+                  >
+                    View Case Study
+                  </a>  
+                )} */}
               </div>
             </div>
           </div>
@@ -148,7 +199,6 @@ export default function Portfolio() {
           Testimonials
         </h2>
         <div className="bg-gray-800 border border-cyan-500/30 rounded-xl p-8 shadow-lg text-center">
-          {/* Stars */}
           <div className="flex justify-center mb-4">
             {[...Array(5)].map((_, i) => (
               <Star
@@ -158,7 +208,6 @@ export default function Portfolio() {
             ))}
           </div>
 
-          {/* Review Text */}
           <p className="text-lg italic text-gray-300 mb-6">
             "Callum was brilliant to work with. Communication was great, he
             explained everything clearly, and the site was up and running much
@@ -171,7 +220,6 @@ export default function Portfolio() {
             developer."
           </p>
 
-          {/* Reviewer */}
           <h4 className="font-bold text-cyan-400">
             — J Jackson Decor & Joinery
           </h4>

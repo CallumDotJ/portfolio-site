@@ -35,8 +35,8 @@ export default function Services() {
       icon: <Smartphone className="w-10 h-10 text-cyan-400" />,
       description:
         "Cross-platform mobile apps with sleek UI and high performance.",
-      oldPrice: "£750",
-      price: "From £500",
+      oldPrice: "£2000",
+      price: "From £1700",
       features: [
         "iOS & Android compatible",
         "Optimised performance",
