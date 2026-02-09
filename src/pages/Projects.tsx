@@ -220,9 +220,7 @@ export default function Portfolio() {
             developer."
           </p>
 
-          <h4 className="font-bold text-cyan-400">
-            — J Jackson Decor & Joinery
-          </h4>
+          
         </div>
       </section>
 
