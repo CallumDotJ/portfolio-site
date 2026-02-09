@@ -418,11 +418,6 @@ export default function Home() {
               Callum to any small business owner looking for a reliable and
               friendly web developer."
             </p>
-
-            {/* Reviewer */}
-            <h4 className="font-bold text-cyan-400">
-              — J Jackson Decor & Joinery
-            </h4>
           </div>
         </section>
 
