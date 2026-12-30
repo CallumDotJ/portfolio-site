@@ -3,124 +3,40 @@ import { Link } from "react-router-dom";
 
 import HeroSection from "../components/HeroSection";
 import "animate.css";
-import { motion } from "framer-motion";
 
-import {
-  Code,
-  Globe,
-  Layout,
-  Search,
-  Smartphone,
-  Wrench,
-  Star,
-} from "lucide-react";
-
-const services = [
-  {
-    title: "Custom Website Development",
-    icon: <Globe className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Tailored websites designed for performance, scalability, and your brand’s unique needs.",
-    price: "From £300",
-    features: [
-      "Responsive on all devices",
-      "SEO-friendly structure",
-      "Fast loading speeds",
-      "Clean, maintainable code",
-    ],
-  },
-  {
-    title: "Web Application Development",
-    icon: <Code className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Bespoke web apps built to power your operations and engage users effectively.",
-    price: "From £450",
-    features: [
-      "Custom backend systems",
-      "Secure authentication",
-      "Real-time features",
-      "Scalable architecture",
-    ],
-  },
-  {
-    title: "Mobile Application Development",
-    icon: <Smartphone className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Cross-platform mobile apps with sleek UI and high performance.",
-    price: "From £500",
-    features: [
-      "iOS & Android compatible",
-      "Optimised performance",
-      "User-friendly design",
-      "Integration with APIs",
-    ],
-  },
-  {
-    title: "Website Maintenance & Support",
-    icon: <Wrench className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Keep your site secure, fast, and up-to-date with ongoing maintenance.",
-    price: "From £25/mo",
-    features: [
-      "Security updates",
-      "Performance monitoring",
-      "Content updates",
-      "Bug fixes",
-    ],
-  },
-  {
-    title: "UI/UX Design",
-    icon: <Layout className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Intuitive and visually stunning interfaces to delight your users.",
-    price: "From £150",
-    features: [
-      "Wireframes & prototypes",
-      "Pixel-perfect designs",
-      "User testing",
-      "Accessibility-focused",
-    ],
-  },
-  {
-    title: "SEO Optimisation",
-    icon: <Search className="w-10 h-10 text-cyan-400" />,
-    description:
-      "Boost your visibility and reach the right audience organically.",
-    price: "From",
-    features: [
-      "Keyword research",
-      "Meta & schema optimisation",
-      "Technical SEO audits",
-      "Speed improvements",
-    ],
-  },
-];
+import { Code, Globe, Layout, Search, Smartphone, Wrench, Star } from "lucide-react";
+import { services } from "../data/services";
 
 const faqData = [
   {
-    question: "How long does it take to build a website?",
+    question: "What can you automate?",
     answer:
-      "Typically, small to medium websites take between 1 to 6 weeks depending on complexity and requirements.",
+      "Examples include recurring reports, spreadsheet processing, moving data between tools, sending notifications and replacing repetitive manual steps. I’ll assess whether automation is practical for your specific process.",
   },
   {
-    question: "Do you offer custom designs or use templates?",
+    question: "How much does an automation project cost?",
     answer:
-      "All websites and applications are custom-designed to fit your brand and goals — no generic templates.",
+      "A small, clearly defined workflow starts from £750. I agree the scope, deliverables and fixed price with you before development starts. Any required third-party subscriptions or hosting costs are quoted separately.",
   },
   {
-    question: "Will my website be mobile-friendly?",
+    question: "How long will my project take?",
     answer:
-      "Absolutely! Every project is built with a mobile-first approach to ensure seamless performance on all devices.",
+      "It depends on the scope, access to your existing systems and testing requirements. We agree a realistic delivery date at the start rather than promising a turnaround before understanding the work.",
   },
   {
-    question: "Can you help with SEO and digital marketing?",
+    question: "Can you work with the software I already use?",
     answer:
-      "Yes, SEO optimisation is one of our core services to help boost your site’s visibility and organic reach.",
+      "Yes, where the tools provide suitable APIs or other supported integration options. I’ll check compatibility and discuss any constraints before quoting.",
   },
   {
-    question: "Do you provide ongoing support and maintenance?",
+    question: "Will I need an ongoing contract?",
     answer:
-      "We offer maintenance packages to keep your site secure, updated, and performing optimally after launch.",
+      "No ongoing retainer is required for a fixed-scope project. I provide a documented handover and agree any post-delivery support separately.",
+  },
+  {
+    question: "Do you work with agencies?",
+    answer:
+      "Yes. I can take on individual backend, automation or full-stack projects with an agreed scope and handover, including work within an existing codebase.",
   },
 ];
 
@@ -136,6 +52,8 @@ function FAQSection() {
         {faqData.map((faq, index) => (
           <div key={index} className="border border-cyan-500 rounded-lg">
             <button
+              type="button"
+              aria-expanded={openIndex === index}
               onClick={() => setOpenIndex(openIndex === index ? null : index)}
               className="w-full text-left px-6 py-4 flex justify-between items-center focus:outline-none"
             >
@@ -169,18 +87,14 @@ export default function Home() {
                   C.J. Development
                 </h3>
                 <p className="font-semibold mb-4 text-gray-300 text-lg">
-                  Delivering modern, high-performance websites tailored for
-                  growing businesses.
+                  Practical software that helps small businesses save time and reduce repetitive work.
                 </p>
                 <p className="font-medium text-gray-400 mb-8">
-                  I craft custom websites and mobile applications that are fast,
-                  responsive, and designed to convert visitors into customers.
+                  I’m Callum, an independent software engineer. I build business automations, connect existing systems and develop bespoke tools. I also take on fixed-scope development projects for agencies.
                 </p>
                 <div className="mt-6 flex flex-col items-center sm:flex-row gap-6">
-                  <Link to="/contact">
-                    <button className="bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 w-40 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
-                      Get In Touch
-                    </button>
+                  <Link to="/contact" className="inline-block text-center bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 w-40 transition duration-300 ease-in-out transform hover:scale-105 hover:shadow-lg">
+                    Get In Touch
                   </Link>
                   <Link
                     to="/projects"
@@ -204,15 +118,15 @@ export default function Home() {
         </section>
         {/* Services Section */}
         <div className=" md:p-20 p-10 text-center    ">
-          <h1 className="text-3xl font-bold mb-4 ">Services</h1>
+          <h2 className="text-3xl font-bold mb-4">Services</h2>
           <p className="text-lg text-center font-semibold mb-8 text-white">
-            Here’s what I can help you with...
+            From a single automated workflow to a bespoke application, with a clear scope agreed upfront.
           </p>
 
           <div className="grid gap-8 md:grid-cols-3">
-            {services.map((service, i) => (
+            {services.map((service) => (
               <div
-                key={i}
+                key={service.title}
                 className="bg-gray-900 border border-cyan-500/30 rounded-xl p-6 hover:border-cyan-400 hover:shadow-lg hover:shadow-cyan-500/20 transition"
               >
                 <h3 className="text-xl font-bold mb-2 flex items-center space-x-3">
@@ -220,17 +134,15 @@ export default function Home() {
                   <span>{service.title}</span>
                 </h3>
                 <p className="text-gray-400 mb-4">{service.description}</p>
-                {/* <p className="text-cyan-400 font-semibold">{service.price}</p> */}
+                <p className="text-cyan-400 font-semibold">{service.price}</p>
               </div>
             ))}
           </div>
         </div>
 
         <div className="text-center mt-0">
-          <Link to="/contact">
-            <button className="bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 transition">
-              Request a Quote
-            </button>
+          <Link to="/contact" className="inline-block bg-cyan-400 text-black px-6 py-3 rounded-2xl font-semibold hover:bg-cyan-600 transition">
+            Request a Quote
           </Link>
         </div>
 
@@ -244,62 +156,56 @@ export default function Home() {
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Globe className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">
-                Affordable & Transparent
+                Fixed-Scope Projects
               </h3>
               <p className="text-gray-300 max-w-xs">
-                Get high-quality websites starting from just £500 — no hidden
-                costs, just value.
+                A clear scope, agreed deliverables and a fixed quote before work begins.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Code className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">
-                Latest Technologies
+                Built for Your Business
               </h3>
               <p className="text-gray-300 max-w-xs">
-                I build with modern frameworks, tools, and best practices to
-                future-proof your project.
+                I choose practical tools and integrations that suit your existing systems and business needs.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Smartphone className="w-12 h-12 mb-4 text-cyan-400" />
-              <h3 className="text-xl font-semibold mb-2">Fast Turnaround</h3>
+              <h3 className="text-xl font-semibold mb-2">Clear Delivery</h3>
               <p className="text-gray-300 max-w-xs">
-                Quick and efficient development ensures your website is live and
-                generating results faster.
+                A realistic timeline and defined acceptance criteria, agreed before development.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Layout className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">
-                Responsive & Mobile-Friendly
+                Usable by Your Team
               </h3>
               <p className="text-gray-300 max-w-xs">
-                Every project is designed to work flawlessly across all devices
-                and screen sizes.
+                Straightforward tools that fit into the way your team works.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Wrench className="w-12 h-12 mb-4 text-cyan-400" />
-              <h3 className="text-xl font-semibold mb-2">Ongoing Support</h3>
+              <h3 className="text-xl font-semibold mb-2">Documented Handover</h3>
               <p className="text-gray-300 max-w-xs">
-                I provide maintenance and updates so your website stays secure,
-                fast, and evolving with your business.
+                Documentation and an agreed handover so you know how to use the solution, without a required retainer.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center p-6 bg-gray-800 rounded-xl hover:shadow-lg transition">
               <Search className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">
-                SEO & Performance Focused
+                Reliability & Performance
               </h3>
               <p className="text-gray-300 max-w-xs">
-                Optimized for speed, search engines, and conversions to help
-                your business grow online.
+                Testing and sensible error handling, with performance and maintainability in mind.
               </p>
             </div>
           </div>
@@ -424,47 +330,36 @@ export default function Home() {
         {/* About me section */}
         <section className="bg-black py-20 px-6 md:px-20 text-white max-w-7xl mx-auto">
           <h2 className="text-4xl font-extrabold text-center mb-8">
-            More Than Code — We Build Your Digital Future
+            Software That Solves Real Problems
           </h2>
           <p className="text-center max-w-3xl mx-auto mb-16 text-gray-300">
-            We combine creativity, technology, and strategy to craft websites
-            and apps that don't just look great but drive measurable business
-            growth.
+            I focus on making the day-to-day work of a business simpler, whether that means automating a manual task, connecting two systems or building a tool your team can use.
           </p>
 
           <div className="grid gap-12 md:grid-cols-3">
             <div className="flex flex-col items-center text-center">
-              <svg
-                className="w-12 h-12 mb-4 text-cyan-400" /* your design icon */
-              />
+              <Search className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">
-                Design with Purpose
+                Understand the Problem
               </h3>
               <p className="text-gray-400 max-w-sm">
-                Clean, intuitive designs tailored to your brand and optimized
-                for conversion.
+                We identify the repetitive process, bottleneck or feature that needs attention.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center">
-              <svg
-                className="w-12 h-12 mb-4 text-cyan-400" /* performance icon */
-              />
+              <Code className="w-12 h-12 mb-4 text-cyan-400" />
               <h3 className="text-xl font-semibold mb-2">Built to Perform</h3>
               <p className="text-gray-400 max-w-sm">
-                Lightning-fast, reliable code that ensures smooth user
-                experiences across all devices.
+                I build and test a solution against the agreed requirements.
               </p>
             </div>
 
             <div className="flex flex-col items-center text-center">
-              <svg
-                className="w-12 h-12 mb-4 text-cyan-400" /* trust/security icon */
-              />
-              <h3 className="text-xl font-semibold mb-2">Trusted Partner</h3>
+              <Wrench className="w-12 h-12 mb-4 text-cyan-400" />
+              <h3 className="text-xl font-semibold mb-2">Handover with Confidence</h3>
               <p className="text-gray-400 max-w-sm">
-                Ongoing support, SEO best practices, and analytics integrations
-                to help your business grow.
+                You get a clear handover and documentation. Any additional work is scoped separately.
               </p>
             </div>
           </div>
@@ -479,53 +374,37 @@ export default function Home() {
           </div>
         </section>
 
-        {/* SALE / Promo Section */}
+        {/* Fixed-scope automation offer */}
         <section className="bg-gradient-to-r from-cyan-500 to-blue-600 text-black py-16 px-6 md:px-20 text-center rounded-2xl shadow-lg max-w-6xl mx-auto mt-12">
           <h2 className="text-4xl font-extrabold mb-4">
-            🔥 Limited Time Offer
+            Automate One Business Process
           </h2>
           <p className="text-lg font-semibold mb-6">
-            Get your professional business website starting from just
-            <span className="text-white font-bold"> £300 </span>!
+            Fixed-scope automation projects starting from <span className="text-white font-bold">£750</span>.
           </p>
           <p className="max-w-2xl mx-auto text-black/90 mb-8">
-            Normally priced at £499+, this special deal gives you a fast,
-            responsive, and SEO-friendly site — perfect for small businesses
-            looking to make a big impact online without breaking the bank.
+            Tell me about one repetitive task. I’ll check whether it can be automated, agree the scope and fixed price, then build, test and hand over the workflow. No ongoing retainer required.
           </p>
-          <Link to="/contact">
-            <button className="bg-black text-cyan-400 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-900 transition transform hover:scale-105 shadow-md">
-              Claim This Deal
-            </button>
+          <Link to="/contact" className="inline-block bg-black text-cyan-400 px-8 py-4 rounded-xl font-semibold text-lg hover:bg-gray-900 transition transform hover:scale-105 shadow-md">
+            Discuss Your Workflow
           </Link>
         </section>
 
         {/* FAQ Section */}
         <FAQSection />
 
-        {/* Package Deals Section */}
+        {/* Services link */}
         <section>
           <div className="flex flex-col sm:flex-row md:pr-30 md:space-y-0 space-y-5 justify-center items-center pb-10 space-x-5 ">
             <p className="">
-              Let's have a look at the <span className="font-bold">deals</span>
-              ...
+              Explore the <span className="font-bold">services</span> and find the right fit for your project.
             </p>
 
-            <Link to="/services ">
-              <motion.button
-                className="bg-cyan-300  text-black px-5 py-3 rounded-lg flex items-center gap-2"
-                animate={{
-                  x: [0, -3, 3, -2, 2, 0],
-                }}
-                transition={{
-                  repeat: Infinity,
-                  duration: 1.5,
-                  repeatDelay: 2,
-                }}
-              >
-                Next
-                <span>→</span>
-              </motion.button>
+            <Link
+              to="/services"
+              className="bg-cyan-300 text-black px-5 py-3 rounded-lg flex items-center gap-2 hover:bg-cyan-400 transition"
+            >
+              View Services <span aria-hidden="true">→</span>
             </Link>
           </div>
         </section>
