@@ -247,8 +247,7 @@ export default function Portfolio() {
           Ready to Start Your Project?
         </h2>
         <p className="text-gray-400 mb-8">
-          Whether you need a stunning website, a custom app, or ongoing support,
-          I offer affordable packages to help your business grow.
+          Need a website, an automated workflow, an integration or a bespoke tool? Tell me about your project and I’ll provide a fixed quote for the agreed scope.
         </p>
         <a
           href="/contact"

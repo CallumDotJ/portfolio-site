@@ -16,21 +16,21 @@ export default function Contact() {
 
   const steps: Step[] = [
     {
-      title: "Understanding Your Vision",
+      title: "Define the Scope",
       description:
-        "We’ll start with a conversation to fully understand your goals, ideas, and requirements for the project.",
+        "Tell me about the process or technical problem. We agree the deliverables, timeline and fixed price before work begins.",
       icon: <Lightbulb className="w-10 h-10 text-cyan-400" />,
     },
     {
-      title: "Design & Development",
+      title: "Build & Test",
       description:
-        "I’ll transform your vision into a modern, responsive, and user-friendly digital experience using the latest tools and technologies.",
+        "I build the agreed solution and test that it meets the requirements. Any new requests can be scoped separately.",
       icon: <Code className="w-10 h-10 text-cyan-400" />,
     },
     {
-      title: "Launch & Support",
+      title: "Handover",
       description:
-        "After your project goes live, I’ll ensure it runs smoothly and provide support where needed to keep it performing at its best.",
+        "I hand over the working solution and documentation. Any additional support is agreed separately.",
       icon: <Rocket className="w-10 h-10 text-cyan-400" />,
     },
   ];
@@ -65,7 +65,7 @@ export default function Contact() {
     <div className="bg-black text-white px-6 py-50 md:px-20">
       <h1 className="text-4xl font-extrabold mb-8 text-center">Contact Me</h1>
       <p className="text-center text-gray-300 mb-4">
-        Let’s discuss your project and bring your ideas to life.
+        Tell me what you want to automate, integrate or build. Small, fixed-scope automation projects start from £750.
       </p>
 
       {/* Direct email link */}
@@ -127,7 +127,7 @@ export default function Contact() {
           <textarea
             name="message"
             className="w-full p-3 rounded-lg bg-gray-900 border border-cyan-500/30 focus:border-cyan-400 outline-none"
-            placeholder="Tell me about your project..."
+            placeholder="What is the current process, what tools do you use, and what would you like to improve?"
             rows={5}
             required
           ></textarea>
